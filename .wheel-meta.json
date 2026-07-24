@@ -1,0 +1,18 @@
+{
+  "wheel_id": 131,
+  "structure": "umbrella",
+  "slug": "springfield-lakes-garage-doors-mr-102",
+  "project": "trades-costs-slgdm-102",
+  "parent_t1_ref": "springfield-lakes-garage-doors-mr",
+  "node_role": "feeder",
+  "money_target": "springfieldlakesgaragedoors.com.au",
+  "primary_kw": "trades costs",
+  "intended_url": "https://aumedia.neocities.org/trades-costs-slgdm-102/index.html",
+  "links": [
+    {
+      "target_url": "http://trades-slgdm-150.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "trades",
+      "rel": "follow"
+    }
+  ]
+}
